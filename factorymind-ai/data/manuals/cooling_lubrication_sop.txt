@@ -1,0 +1,39 @@
+Cooling and Lubrication Systems Maintenance SOP
+
+Section 1: Cooling System Failure Signature
+
+A failing cooling system produces a sharp temperature rise -- often 45-55%
+above baseline -- paired with a simultaneous drop in coolant pressure,
+frequently down to a third or less of normal operating pressure. This
+combined signature (temperature up, coolant pressure down, moving
+together) is highly specific to cooling system failure and is not
+produced by bearing or motor faults, which do not affect coolant
+pressure. Root causes include a failed coolant pump, a blocked coolant
+line, or a leak in the cooling circuit. Error code E-340 corresponds to
+this failure mode.
+
+Do not continue operating equipment showing this signature. Sustained
+operation with inadequate cooling risks thermal damage well beyond the
+immediate component and can compromise seals and electronics elsewhere
+in the machine. Machines flagged with this pattern require human
+inspection before restart -- do not clear the fault and resume production
+without a coolant system check.
+
+Section 2: Lubrication Failure Signature
+
+Lubrication failure produces a vibration and temperature signature that
+can resemble early bearing degradation, but the underlying mechanism is
+different: inadequate lubrication increases friction across moving
+surfaces broadly, rather than at a single bearing race. Technician notes
+from resolved incidents typically describe "dry" or "discolored" lubricant
+and recommend a full lubrication system service (E-227) rather than
+component replacement. When vibration and temperature are both elevated
+and maintenance history shows an overdue or skipped lubrication service,
+weigh lubrication failure alongside bearing degradation as a candidate
+rather than defaulting to one or the other.
+
+Section 3: Scheduled Lubrication
+
+Lubrication service is scheduled every 60 days. An overdue lubrication
+service combined with a vibration/temperature signature is meaningful
+supporting evidence for a lubrication-related root cause.

@@ -1,0 +1,35 @@
+Sensor Fault Identification Guide
+
+Section 1: Distinguishing a Sensor Malfunction From a Real Fault
+
+A malfunctioning sensor typically produces a sudden, physically
+implausible reading -- a value that jumps far outside any realistic
+operating range in a single step, rather than drifting gradually -- while
+every OTHER sensor on the same machine remains within its normal range
+throughout. Real mechanical or electrical faults almost always produce a
+correlated signature across two or more sensors (for example, vibration
+and temperature rising together for a bearing fault). A single-sensor,
+single-step, physically implausible jump with no corroborating signal
+elsewhere on the machine should be treated as a probable sensor
+malfunction (error code E-090) rather than a genuine process fault.
+
+Section 2: Verification Steps
+
+Before dispatching a full mechanical inspection based on a single-sensor
+anomaly, confirm the reading against a secondary source where available
+(a redundant sensor, an operator's manual gauge check, or historical
+readings from the same sensor). If the anomalous sensor's history shows
+prior similar spikes with no associated failure, this further supports a
+sensor malfunction rather than a process fault. Replace or recalibrate
+sensors that produce more than one implausible reading within a 30-day
+period.
+
+Section 3: Equipment Specifications (General)
+
+Standard operating ranges vary by installed equipment; consult the
+machine-specific nameplate and the Sensor table in the asset management
+system for exact normal_min/normal_max values. As a general guideline,
+sustained readings beyond 150% of the published normal_max, arriving
+within a single sample interval, are inconsistent with realistic
+mechanical drift and should raise suspicion of instrumentation fault
+rather than process fault.

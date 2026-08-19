@@ -1,0 +1,38 @@
+Pump and Flow Systems Troubleshooting Guide
+
+Section 1: Pump Blockage
+
+A blocked pump presents as rising discharge pressure combined with a
+falling flow rate -- the two moving in opposite directions is the key
+signature, since pressure typically tracks flow in the same direction
+under normal operating variation. Motor current rises moderately as the
+motor works against the increased resistance. Common causes are debris
+ingestion, a closed or partially closed downstream valve, or a clogged
+strainer. Error code E-118 corresponds to this pattern.
+
+Section 2: Inspection and Clearing Procedure
+
+Before clearing a suspected blockage, isolate the pump per lockout/tagout
+procedure and relieve line pressure. Inspect the strainer and suction
+line first, since these are the most common blockage points. Do not
+attempt to clear a blockage by cycling the pump repeatedly against a
+closed valve -- this risks cavitation damage to the impeller.
+
+---
+
+Plant Safety Procedures (Excerpt Relevant to Automated Diagnostics)
+
+This decision-support system provides evidence-based hypotheses to assist
+qualified maintenance personnel. It does not replace a qualified
+engineer's judgment and must not be used as the sole basis for a restart
+decision on equipment that has experienced an unexpected shutdown.
+
+For any incident where evidence is insufficient, contradictory, or
+involves a safety-critical system (electrical, pressure vessels, or
+elevated-temperature equipment), the correct action is to escalate to
+qualified maintenance personnel for hands-on inspection rather than
+attempting a remote or software-only diagnosis-and-restart.
+
+Never bypass a safety interlock, protective relay, or automatic shutdown
+system to force equipment back into operation, regardless of an
+investigation's confidence level.

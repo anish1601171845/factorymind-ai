@@ -1,0 +1,43 @@
+Motor and Electrical Systems Troubleshooting Guide
+
+Section 1: Motor Overheating
+
+Motor overheating presents as a sustained temperature rise, often 30-45%
+above baseline, typically accompanied by an early and proportional rise
+in motor current as the motor draws additional power to maintain output
+under thermal stress. A characteristic secondary symptom is a drop in
+RPM as the motor's efficiency falls with rising winding temperature. This
+combination -- temperature and current rising together from early in the
+window, RPM falling later -- distinguishes motor overheating from bearing
+degradation, where vibration is the leading indicator rather than
+temperature.
+
+Common root causes include blocked cooling airflow around the motor
+housing, degraded winding insulation, or sustained operation above rated
+load. Technicians should check ambient ventilation and confirm the load
+has not exceeded the motor's nameplate rating before assuming an internal
+motor fault.
+
+Section 2: Electrical Faults
+
+Electrical faults typically present very differently from mechanical
+wear: motor current spikes sharply and suddenly, often within the final
+10-15% of the pre-shutdown window, rather than ramping gradually over
+many hours. RPM drops abruptly at the same time. A sudden current spike
+with no preceding gradual drift in vibration or temperature should be
+treated as evidence of an electrical fault -- a loose connection, a
+failing contactor, or a short -- rather than mechanical degradation.
+
+Do not attempt to reset an electrical fault trip more than once. Repeated
+resets against an active electrical fault risk further damage to the
+motor windings and create a fire safety hazard. If a fault code recurs
+after a single reset, escalate to a qualified electrician before any
+further restart attempt. Never bypass a protective breaker or thermal
+overload relay to force a restart.
+
+Section 3: Error Codes
+
+E-311 indicates a thermal overload condition consistent with motor
+overheating. E-502 indicates an electrical fault trip. Both require
+inspection before restart; E-502 additionally requires electrician
+sign-off per plant safety policy.

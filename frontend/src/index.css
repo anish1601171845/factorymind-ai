@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  /* Design tokens -- industrial control-room palette, not a generic dashboard default */
+  --color-graphite-950: #0d1013;
+  --color-graphite-900: #12161b;
+  --color-graphite-850: #171c22;
+  --color-panel: #1a2028;
+  --color-panel-raised: #212832;
+  --color-hairline: #2a323d;
+  --color-hairline-bright: #3a4552;
+
+  --color-text-primary: #e7ebf1;
+  --color-text-secondary: #a8b2c0;
+  --color-text-muted: #6b7684;
+
+  --color-status-running: #34d399;
+  --color-status-warning: #f2b84b;
+  --color-status-down: #f2665a;
+  --color-status-running-dim: #1a3d33;
+  --color-status-warning-dim: #3d3018;
+  --color-status-down-dim: #3d1c1a;
+
+  --color-signal-amber: #ff9d3f;
+  --color-signal-cyan: #4fd6e0;
+
+  --font-mono: "IBM Plex Mono", "JetBrains Mono", ui-monospace, monospace;
+  --font-sans: "IBM Plex Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+  body {
+    background-color: var(--color-graphite-950);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection {
+    background-color: var(--color-signal-amber);
+    color: var(--color-graphite-950);
+  }
+  *:focus-visible {
+    outline: 2px solid var(--color-signal-cyan);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .font-mono-data {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+  .panel {
+    background-color: var(--color-panel);
+    border: 1px solid var(--color-hairline);
+  }
+  .scanline-divider {
+    background-image: repeating-linear-gradient(
+      90deg,
+      var(--color-hairline-bright) 0,
+      var(--color-hairline-bright) 4px,
+      transparent 4px,
+      transparent 9px
+    );
+    height: 1px;
+  }
+}
